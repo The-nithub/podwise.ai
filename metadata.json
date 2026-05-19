@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PodWise AI",
+  "description": "Multi-Agent Kubernetes Observability \u0026 Dependency Intelligence Platform. Real-time pod visualization, traffic simulation, and AI-driven analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
